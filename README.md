@@ -31,7 +31,7 @@ I build responsive web applications and user-focused product experiences, with h
 ## 💼 Professional Experience
 
 ### Software Developer — Medos
-**Paid Internship | April 2025 – January 2026**
+** April 2025 – January 2026**
 
 - Worked on the Medos SDK and contributed to application-level functionality.
 - Developed an appointment calendar and booking system for doctor consultations.
@@ -44,8 +44,6 @@ I build responsive web applications and user-focused product experiences, with h
 - Performed frontend and backend testing across website features.
 
 **Technologies:** React.js, Next.js, TypeScript, JavaScript, Lucide React, REST APIs.
-
-**Project:** [Dr. Ralph Appointment System](https://github.com/MediLaunch/dr-ralph-appoint)
 
 *Received and accepted a permanent role offer following the internship.*
 
@@ -60,16 +58,12 @@ Walliswell is a photographer platform where photographers can publish their artw
 - Revised the Guide page on the main website.
 - Tested frontend changes and verified updates across the website experiences.
 
-**Project Preview:** [Walliswell Studio](https://walliswell-studio-preview.web.app)
-
 ### Frontend Developer — MotoresQ
 **Freelance | October 2026 – November 2026**
 
 - Developed responsive frontend pages and components for a motors e-commerce website.
 - Refined product-browsing layouts and navigation.
 - Improved responsive styling and storefront usability.
-
-**Project Preview:** [MotoresQ Shopify Theme](https://cjcsmj-9v.myshopify.com?preview_theme_id=190297407808)
 
 ---
 
@@ -179,18 +173,6 @@ Bachelor of Technology — Computer Science & Engineering
 2023 – 2027
 
 ---
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Koniosh&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Koniosh&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koniosh&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-
-</div>
 
 ### Contribution Activity
 
