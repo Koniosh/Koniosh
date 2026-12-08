@@ -2,7 +2,7 @@
 
 # Hi, I'm Shivanshi Upadhyay 👋
 
-### Full Stack Developer | Frontend Engineer | B.Tech CSE '27
+### Full Stack Developer | Frontend Engineer | B.Tech CSE '27(Final Year)
 
 I build responsive web applications and user-focused product experiences, with hands-on experience in frontend engineering, backend development, API integration, payment-flow testing and full-stack application development.
 
