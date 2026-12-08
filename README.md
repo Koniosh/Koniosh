@@ -1,3 +1,4 @@
+```
  <div align="center">
 
 # Hi, I'm Shivanshi Upadhyay 👋
@@ -77,8 +78,10 @@ Walliswell is a photographer platform where photographers can publish their artw
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Also:** ShadCN UI, Lucide React, HTML5, CSS3.
+![Shadcn UI](https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![Lucide React](https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge&logo=lucide&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Backend Development & APIs
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
@@ -87,16 +90,19 @@ Walliswell is a photographer platform where photographers can publish their artw
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-**Also:** REST APIs, Authentication, JWT, API integration and migration.
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Authentication](https://img.shields.io/badge/Authentication-4A154B?style=for-the-badge&logo=auth0&logoColor=white)
+![API Integration](https://img.shields.io/badge/API_Integration-00897B?style=for-the-badge&logo=swagger&logoColor=white)
+![Database Migrations](https://img.shields.io/badge/Database_Migrations-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Databases & Messaging
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-**Also:** Mongoose, MongoDB Atlas.
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### Testing, Tools & Infrastructure
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -104,11 +110,16 @@ Walliswell is a photographer platform where photographers can publish their artw
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**Also:** Jest, Mocha, CI/CD, PapaParse.
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Mocha](https://img.shields.io/badge/Mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![PapaParse](https://img.shields.io/badge/PapaParse-4A90E2?style=for-the-badge&logo=papaparse&logoColor=white)
 
 ### Other Languages
-C#, PHP, Java and Python.
+![C Sharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
@@ -174,33 +185,13 @@ Bachelor of Technology — Computer Science & Engineering
 
 ---
 
-### Contribution Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/409ba5/Koniosh" width="100%" alt="GitHub contribution heatmap" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://koniosh.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivanshi_Upadhyay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivanshi-u-9a7573281)
-[![GitHub](https://img.shields.io/badge/GitHub-KONIOSH-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Koniosh)
 [![Email](https://img.shields.io/badge/Email-shivanshidm%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshidm@gmail.com)
 
 </div>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile! 👋
-
-*Building, learning and improving — one project at a time.*
-
-</div>
+```
