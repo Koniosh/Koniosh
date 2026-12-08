@@ -31,7 +31,7 @@ I build responsive web applications and user-focused product experiences, with h
 ## 💼 Professional Experience
 
 ### Software Developer — Medos
-** April 2025 – January 2026 **
+**April 2025 – January 2026**
 
 - Worked on the Medos SDK and contributed to application-level functionality.
 - Developed an appointment calendar and booking system for doctor consultations.
