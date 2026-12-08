@@ -1,183 +1,226 @@
-<div align="center">
-  <img src="https://em-content.zobj.net/thumbs/160/apple/325/waving-hand_1f44b.png" height="30" />
-  <h1>Hello, I'm Shivanshi Upadhyay!</h1>
-  <h3>Aspiring Software Engineer | Full Stack Developer | Open Source Enthusiast</h3>
-</div>
+ <div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Koniosh&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Koniosh?label=Followers&style=social" alt="GitHub followers" />
-</p>
+# Hi, I'm Shivanshi Upadhyay 👋
 
-<div align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500" />
+### Full Stack Developer | Frontend Engineer | B.Tech CSE '27
+
+I build responsive web applications and user-focused product experiences, with hands-on experience in frontend engineering, backend development, API integration, payment-flow testing and full-stack application development.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://koniosh.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivanshi-u-9a7573281)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshidm@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Koniosh&style=flat-square&color=blue)
+![GitHub Followers](https://img.shields.io/github/followers/Koniosh?style=flat-square&logo=github)
+
 </div>
 
 ---
 
-## 🚀 About Me
+## 👩‍💻 About Me
 
-I'm a passionate **Full Stack Developer** specializing in modern web technologies and open-source contributions. Currently working as an **SDE Intern at Medos** and have experience as a **Backend + Frontend Developer at Coding Bits**.
-
-- 🔭 **Currently working on:** Dynamic solutions for real-world problems
-- 🌱 **Learning:** Java, Spring Boot, Advanced Full Stack Development  
-- 👯 **Looking to collaborate on:** Full Stack Development projects
-- 💬 **Ask me about:** React, TypeScript, Node.js, Web Development
-- 📫 **Reach me at:** shivanshidm@gmail.com
-- ⚡ **Fun fact:** I can avoid coding for max 2 seconds!
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at Kamla Nehru Institute of Technology, Sultanpur.
+- 💻 Full Stack Developer with professional experience in building web applications and frontend product experiences.
+- 🚀 Worked on appointment booking, queue management, website builder, e-commerce and photographer platform experiences.
+- 🧩 Interested in building scalable applications, clean user interfaces and reliable backend integrations.
+- 🤝 Interested in collaborating on meaningful full-stack and open-source projects.
+- 📫 Reach me at **shivanshidm@gmail.com**.
 
 ---
 
 ## 💼 Professional Experience
 
-**Current Role:**
-- Position: SDE Intern
-- Company: Medos  
-- Focus: Full Stack Development
+### Software Developer — Medos
+**Paid Internship | April 2025 – January 2026**
 
-**Previous Experience:**
-- Position: Backend + Frontend Developer
-- Company: Coding Bits
-- Achievements: Built dynamic solutions for real-life problems
+- Worked on the Medos SDK and contributed to application-level functionality.
+- Developed an appointment calendar and booking system for doctor consultations.
+- Independently built a queue management system, including its dashboard, appointment calendar and appointment settings.
+- Worked on doctor and user token-purchase flows to support discounts on appointment bookings and application usage.
+- Delivered a website builder service and successfully onboarded a client, contributing to the organisation securing funding.
+- Improved the website builder's UI/UX using React.js, Next.js, TypeScript and Lucide React.
+- Fixed performance bottlenecks and interface issues to improve responsiveness.
+- Migrated APIs from v1 to v2 while maintaining stability and backward compatibility.
+- Performed frontend and backend testing across website features.
+
+**Technologies:** React.js, Next.js, TypeScript, JavaScript, Lucide React, REST APIs.
+
+**Project:** [Dr. Ralph Appointment System](https://github.com/MediLaunch/dr-ralph-appoint)
+
+*Received and accepted a permanent role offer following the internship.*
+
+### Frontend Developer — Walliswell
+**Freelance | August 2026 – September 2026**
+
+Walliswell is a photographer platform where photographers can publish their artwork for customers to discover and purchase.
+
+- Built frontend features across three website experiences: Main Website, Admin Website and Studio Website.
+- Tested Razorpay integration and frontend payment flows.
+- Updated Contribution and Contributor Policies.
+- Revised the Guide page on the main website.
+- Tested frontend changes and verified updates across the website experiences.
+
+**Project Preview:** [Walliswell Studio](https://walliswell-studio-preview.web.app)
+
+### Frontend Developer — MotoresQ
+**Freelance | October 2026 – November 2026**
+
+- Developed responsive frontend pages and components for a motors e-commerce website.
+- Refined product-browsing layouts and navigation.
+- Improved responsive styling and storefront usability.
+
+**Project Preview:** [MotoresQ Shopify Theme](https://cjcsmj-9v.myshopify.com?preview_theme_id=190297407808)
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technical Skills
 
-### **Languages**
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### **Frontend Development**
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
+**Also:** ShadCN UI, Lucide React, HTML5, CSS3.
 
-### **Backend Development**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
-</p>
+### Backend Development & APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-### **Databases**
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+**Also:** REST APIs, Authentication, JWT, API integration and migration.
 
-### **Tools & Technologies**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
+### Databases & Messaging
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**Also:** Mongoose, MongoDB Atlas.
+
+### Testing, Tools & Infrastructure
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Also:** Jest, Mocha, CI/CD, PapaParse.
+
+### Other Languages
+C#, PHP, Java and Python.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. CSV Data Import & Management System
+
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Koniosh/.CSVImportSystem)
+
+A full-stack application for importing, managing and displaying employee and product data from CSV files.
+
+- Implemented CSV uploads using Multer and parsing using csv-parser/PapaParse.
+- Stored imported records in MongoDB with unique UUIDs.
+- Built responsive React interfaces with React Router.
+- Added product filtering by Small, Medium and Large sizes.
+
+**Tech:** React.js, Node.js, MongoDB, Express.js, Tailwind CSS, Multer, PapaParse.
+
+### 2. AI-Based Phishing Detection — PhishingShield-AI
+
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Koniosh/PhishingShield-AI)
+
+An AI-powered phishing URL detection project that analyses URL features and uses machine learning models to identify potentially malicious websites.
+
+- Developed URL feature extraction and preprocessing.
+- Integrated machine learning models including Random Forest, Logistic Regression and XGBoost.
+- Built a Flask-based application for URL prediction and risk analysis.
+
+**Tech:** Python, Flask, Scikit-learn, XGBoost, Machine Learning.
+
+### 3. Store Rating System
+
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Koniosh/store-rating-system)
+
+A web application project focused on store ratings and user interactions.
+
+**Tech:** Refer to the repository for the complete implementation and technology details.
+
+### 4. IELTS Institute Website
+
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Koniosh/IELTS-Institute)
+
+A website project for an IELTS institute, focused on its web interface and user-facing experience.
+
+**Tech:** Refer to the repository for the complete implementation and technology details.
+
+---
+
+## 🏆 Achievements & Contributions
+
+- 🥇 Selected as a **Codefest Cafe mentee — 2024 batch**.
+- 🏆 Represented my college and secured a **Top 8 position** at a hackathon organised by iNeuron at LPU, Punjab.
+- 🌍 Contributed to open-source projects and communities including **Zulip, ToolJet and OHC Network**.
+- 💼 Received and accepted a permanent role offer following my Medos internship.
+
+---
+
+## 🎓 Education
+
+**Kamla Nehru Institute of Technology, Sultanpur**  
+Bachelor of Technology — Computer Science & Engineering  
+2023 – 2027
 
 ---
 
 ## 📊 GitHub Analytics
 
-### **GitHub Stats**
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Koniosh&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Koniosh&theme=radical" alt="GitHub Streak" width="49%" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Koniosh&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Koniosh&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koniosh&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+
 </div>
 
-### **Most Used Languages**
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koniosh&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+### Contribution Activity
 
-### **Contribution Overview - 900+ Contributions This Year**
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Koniosh&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f0f6fc&area=true&hide_border=true&custom_title=Annual%20Contribution%20Activity" alt="Contribution Graph" width="100%" />
-</div>
 
-### **Contribution Heatmap**
-<div align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/Koniosh" alt="GitHub Contribution Chart" width="100%" />
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Koniosh&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 
-### **Detailed Activity Analysis**
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Koniosh&theme=github_dark" alt="Profile Summary" width="100%" />
+<img src="https://ghchart.rshah.org/409ba5/Koniosh" width="100%" alt="GitHub contribution heatmap" />
+
 </div>
 
 ---
 
-## 🏆 Achievements & Highlights
-
-- 🎯 **900+ Contributions** in the last year
-- 🚀 **Multiple Full-Stack Projects** deployed in production  
-- 👥 **Open Source Contributor** with focus on web development
-- 💼 **Professional Experience** at leading tech companies
-- 📈 **Consistent Growth** in technical skills and project delivery
-
----
-
-## 🤝 Connect with Me
+## 🤝 Let's Connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/shivanshi-u-9a7573281">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://discordapp.com/users/1191603838185132086">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="mailto:shivanshidm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://medium.com/@koniosh">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://koniosh.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivanshi_Upadhyay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivanshi-u-9a7573281)
+[![GitHub](https://img.shields.io/badge/GitHub-KONIOSH-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Koniosh)
+[![Email](https://img.shields.io/badge/Email-shivanshidm%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshidm@gmail.com)
+
 </div>
 
 ---
 
-## 📈 Weekly Development Breakdown
-
-### **Development Statistics**
-
-| Language | Time Spent | Percentage | Progress |
-|----------|------------|------------|----------|
-| TypeScript | 8hrs 35mins | 60.2% | ████████████████████████████████████████████████████████████ |
-| React | 3hrs 45mins | 26.8% | ██████████████████████████████ |
-| JavaScript | 1hr 20mins | 9.4% | ██████████ |
-| CSS | 30mins | 2.8% | ███ |
-| JSON | 12mins | 0.8% | █ |
-
-### **This Week's Achievements:**
-- 🎯 **60.2%** of time spent on TypeScript development
-- ⚛️ Built **3 new React components** 
-- 🔧 Completed **2 API endpoints** in Node.js
-- 🎨 Improved UI responsiveness with Tailwind CSS
-- 📚 Started learning **Spring Boot fundamentals**
-
----
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=fff&animation=twinkling&fontAlignY=35" />
-</div>
 
-<div align="center">
-  <h3>🌟 Open to collaborations and exciting opportunities! 🌟</h3>
-  <p><strong>Let's build something amazing together!</strong></p>
-</div>
+### Thanks for visiting my profile! 👋
 
-<div align="center">
-  
-![Profile Views](https://komarev.com/ghpvc/?username=Koniosh&style=for-the-badge&color=blueviolet&label=PROFILE%20VIEWS)
-![Last Updated](https://img.shields.io/badge/LAST%20UPDATED-DECEMBER%202024-brightgreen?style=for-the-badge)
+*Building, learning and improving — one project at a time.*
 
-</div>
-
-<div align="center">
-  <sub>💫 Made with passion by <strong>Shivanshi Upadhyay</strong> 💫</sub>
 </div>
