@@ -178,8 +178,6 @@ Bachelor of Technology — Computer Science & Engineering
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Koniosh&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
-
 <img src="https://ghchart.rshah.org/409ba5/Koniosh" width="100%" alt="GitHub contribution heatmap" />
 
 </div>
